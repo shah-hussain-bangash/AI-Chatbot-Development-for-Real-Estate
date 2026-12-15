@@ -51,4 +51,6 @@ The existing synthetic session was resumed in the unpublished QA preview on 15 D
 
 ![QA conversation ends after a request to stop](evidence/qa-ai-end-chat.jpg)
 
-The two Bot Jump destinations are separate workspace agents. They were checked in the builder. A receiving-bot run and a verified sales handoff are still pending.
+## 6. Receiving-agent previews
+
+[Property Agent](../property-agent/README.md) reached the consultation phone prompt, and [Investment Agent](../investment-agent/README.md) reached the off-plan email prompt in separate QA copies. No parent-to-child session was run. The final submissions were withheld because the copied workflows retained existing sales integrations.

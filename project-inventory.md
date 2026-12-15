@@ -10,7 +10,7 @@ Dashboard snapshot observed on 15 December 2026. The dashboard calls these colum
 | 4 | Dubai Property | WhatsApp | 77 | 51 | Workspace listing verified |
 | 5 | Dubai Property Developers Booking Consultation | Web | 8 | 6 | Workspace listing verified |
 | 6 | Land Acquisition | Web | 51 | 14 | Workspace listing verified |
-| 7 | Property Agent | Web | 39 | 13 | Workspace listing verified |
+| 7 | [Property Agent](case-studies/property-agent/README.md) | Web | 39 | 13 | Offer and consultation intake verified in QA |
 | 8 | Project Designing and Funding | Web | 29 | 8 | Workspace listing verified |
 | 9 | Construction Progress | Web | 16 | 10 | Workspace listing verified |
 | 10 | Property Development Management | Web | 17 | 1 | Workspace listing verified |
@@ -19,6 +19,6 @@ Dashboard snapshot observed on 15 December 2026. The dashboard calls these colum
 | 13 | Joint Venture Proposal | Web | 13 | 4 | Workspace listing verified |
 | 14 | Pool-Investment | Web | 9 | 2 | Workspace listing verified |
 | 15 | Pooled Investment Proposal | Web | 10 | 0 | Workspace listing verified |
-| 16 | Investment Agent | Web | 5 | 2 | Workspace listing verified |
+| 16 | [Investment Agent](case-studies/investment-agent/README.md) | Web | 5 | 2 | Off-plan assessment and contact intake verified in QA |
 
 For each project, collect the purpose and audience, diagram the observed flow, verify a running entry point, test the primary and validation paths, and attach evidence of receipt when the flow writes to an external system.

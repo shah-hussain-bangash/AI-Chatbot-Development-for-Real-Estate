@@ -82,9 +82,19 @@
     },
     {
       "id": "E2E-02",
-      "scenario": "Verify the receiving agents and salesperson receipt",
+      "scenario": "Exercise both receiving agents in separate QA sessions",
+      "observed": "Property Agent reached the phone prompt. Investment Agent reached the email prompt. Neither final field was submitted.",
+      "status": "partial",
+      "evidence": [
+        "../../property-agent/README.md",
+        "../../investment-agent/README.md"
+      ]
+    },
+    {
+      "id": "HANDOFF-02",
+      "scenario": "Verify delivery to a sales recipient",
       "status": "not_run",
-      "reason": "The two jumps point to separate workspace agents. A controlled receiving-bot run and sales receipt have yet to be recorded."
+      "reason": "The receiving copies retained existing integrations. Final submission requires a dedicated test destination and authorized test inbox."
     }
   ]
 }

@@ -150,6 +150,46 @@
         "../../property-agent/evidence/qa-consultation-submission.jpg",
         "../../property-agent/evidence/qa-consultation-sheet-receipt.jpg"
       ]
+    },
+    {
+      "id": "JUMP-POOL-01",
+      "scenario": "Select Pool Investment in the parent QA preview",
+      "configuredDestination": "Copy of Property Agent",
+      "observed": "Property Agent welcome menu with offer, case study, consultation, and live chat",
+      "status": "pass",
+      "parentReceipts": [
+        {
+          "row": 6,
+          "values": [
+            "QA Parent POOL-01",
+            "qa-parent-pool-01@example.com",
+            12025550151
+          ]
+        }
+      ],
+      "verifiedRange": "'QA Leads'!A1:D14",
+      "screenshot": "qa-parent-pool-handoff.jpg",
+      "scope": "Parent intake and receiving-screen arrival"
+    },
+    {
+      "id": "JUMP-OFFPLAN-01",
+      "scenario": "Select OFF-Plan in the parent QA preview",
+      "configuredDestination": "Copy of Investment Agent",
+      "observed": "Start Assessment opened the investment-type choices",
+      "status": "pass",
+      "parentReceipts": [
+        {
+          "row": 7,
+          "values": [
+            "QA Parent OFFPLAN-01",
+            "qa-parent-offplan-01@example.com",
+            12025550152
+          ]
+        }
+      ],
+      "verifiedRange": "'QA Leads'!A1:D14",
+      "screenshot": "qa-parent-offplan-handoff.jpg",
+      "scope": "Parent intake and receiving-screen arrival"
     }
   ]
 }

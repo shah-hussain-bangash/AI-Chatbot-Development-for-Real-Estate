@@ -1,24 +1,37 @@
 # Dubai Property Developers AI Assistant
 
-This web chatbot is designed to route Dubai real estate enquiries by visitor role and intent. The first case study follows an investor enquiry from the opening screen through lead capture and receipt in a test sheet.
+The web chatbot provides an intake point for Dubai property enquiries. The builder showed four language options and paths intended for investors, agents, and plot owners. The portfolio test follows an investor enquiry from published intake to a synthetic lead received in a test sheet.
 
-## Evidence recorded on 15 December 2026
+## 1. Open the running project
 
-| Check | Observation | Status |
-| --- | --- | --- |
-| Workspace listing | The project appeared as a web agent. The dashboard showed 148 chats and 21 finished chats. The listing did not show a date range or identify which chats were tests. | Observed |
-| Flow design | The builder showed language options for English, Arabic, Chinese, and Russian, and role options for investor, agent, and plot owner. Visible route labels included off-plan, pooled investment, live chat, and consultation. | Configuration observed |
-| AI and lead routing | The builder showed an AI Agent block with Lead Complete and User Exit/Refusal outputs. A Google Sheets add-row action was present. | Configuration observed |
-| Preview | The last working version loaded and showed the Jennifer widget with required name, email, and phone fields. | Opening screen verified |
-| Draft validation | Preview paused and reported two blocks needing setup. The builder showed four errors and displayed “destination cannot be empty” near the AI Agent outputs and Consultation Jump to block. | Draft blocked |
-| Downstream delivery | Receipt of a synthetic lead in Google Sheets and any sales handoff remain to be demonstrated. | Pending |
+[Open the published chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html). The visitor sees the Jennifer header and a form requesting name, email, and phone.
 
-## Controlled test
+## 2. Review the configured workflow
 
-1. Use an isolated test copy of the bot and a test Google Sheet. Resolve missing destinations in the draft and confirm the preview loads the version under test.
-2. Start a new preview and capture the opening screen. Complete lead capture using synthetic contact data. Follow the English investor / off-plan route and capture the response and confirmation.
-3. Verify that the destination sheet receives exactly one matching row for the test run. Compare the expected and observed fields and record the run time. If the flow calls a separate handoff, verify receipt there as its own check.
-4. Repeat with invalid required fields and with an exit or refusal. Record whether each path ends as expected and whether it creates a row.
-5. Add cropped screenshots of the opening screen, the completed chat, and the matching test record. Keep customer information, account identifiers, and credentials out of the evidence.
+| Component | What the builder showed |
+| --- | --- |
+| Language | English, Arabic, Chinese, and Russian options |
+| Visitor role | Investor, agent, and plot owner |
+| Enquiry options | Off-plan property, pooled investment, consultation, and live chat labels |
+| AI routing | AI Agent block with Lead Complete and User Exit/Refusal outputs |
+| Lead destination | Google Sheets add-row action |
+| Dashboard activity | 148 chats and 21 finished as seen on 15 December 2026. The list displayed no date range. |
 
-The dashboard counts record chat activity. They do not establish qualified leads, consultations booked, or sales.
+## 3. Review the recorded runtime output
+
+The published page was opened on 15 December 2026. With all three fields empty, clicking Continue produced three “This field is required” messages. The form remained on screen. The image records the published chatbot's response.
+
+![Published chatbot showing three required-field validation messages](evidence/required-field-validation.jpg)
+
+[Read the test results](evidence/test-results.json).
+
+## 4. Complete the downstream test
+
+An unpublished QA copy was created. It inherited the existing Google Sheets destination, and Preview was disabled in its builder. The original draft's preview reported two blocks needing setup and showed the last working version. Its builder showed four errors, with missing-destination messages visible near the AI Agent outputs and the consultation Jump to block.
+
+1. Repair the missing destinations in the QA copy and confirm Preview loads the intended version.
+2. Connect a dedicated QA sheet and verify the copy points to that destination.
+3. Run one synthetic investor enquiry through the off-plan path. Capture the chatbot response and compare the submitted values to exactly one matching sheet row.
+4. Check the refusal path and separately verify any human handoff if the tested branch triggers one.
+
+The recorded smoke test covers page load and required-field validation. Lead delivery, AI answer quality, and sales handoff are pending.

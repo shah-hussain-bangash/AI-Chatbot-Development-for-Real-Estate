@@ -1,0 +1,41 @@
+{
+  "checkedOn": "2026-12-15",
+  "timeZone": "Asia/Dubai",
+  "project": "Dubai Property Developers AI Assistant",
+  "publishedDemo": "https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html",
+  "tests": [
+    {
+      "id": "WEB-01",
+      "scenario": "Open published web page",
+      "expected": "Jennifer header and required name, email, and phone intake",
+      "observed": "Jennifer header and all three fields visible",
+      "status": "pass"
+    },
+    {
+      "id": "WEB-02",
+      "scenario": "Click Continue with all fields empty",
+      "expected": "Required-field errors and intake stays visible",
+      "observed": "Three This field is required messages and intake stayed visible",
+      "status": "pass",
+      "screenshot": "required-field-validation.jpg"
+    },
+    {
+      "id": "QA-01",
+      "scenario": "Preview isolated copy",
+      "observed": "QA copy exists, Preview disabled, existing Google Sheets action retained",
+      "status": "blocked"
+    },
+    {
+      "id": "E2E-01",
+      "scenario": "Complete synthetic investor enquiry and match receiving sheet row",
+      "status": "not_run",
+      "reason": "QA preview and dedicated sheet are pending"
+    },
+    {
+      "id": "E2E-02",
+      "scenario": "Verify AI response and human handoff if triggered",
+      "status": "not_run",
+      "reason": "No controlled completed conversation"
+    }
+  ]
+}

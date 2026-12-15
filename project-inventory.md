@@ -10,7 +10,7 @@ Dashboard snapshot observed on 15 December 2026. The dashboard calls these colum
 | 4 | Dubai Property | WhatsApp | 77 | 51 | Workspace listing verified |
 | 5 | Dubai Property Developers Booking Consultation | Web | 8 | 6 | Workspace listing verified |
 | 6 | Land Acquisition | Web | 51 | 14 | Workspace listing verified |
-| 7 | [Property Agent](case-studies/property-agent/README.md) | Web | 39 | 13 | Offer and consultation intake verified in QA |
+| 7 | [Property Agent](case-studies/property-agent/README.md) | Web | 39 | 13 | Offer, consultation intake, and matching spreadsheet receipt verified in QA |
 | 8 | Project Designing and Funding | Web | 29 | 8 | Workspace listing verified |
 | 9 | Construction Progress | Web | 16 | 10 | Workspace listing verified |
 | 10 | Property Development Management | Web | 17 | 1 | Workspace listing verified |

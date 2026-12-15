@@ -125,6 +125,31 @@
         "../../investment-agent/evidence/qa-corrected-submission.jpg",
         "../../investment-agent/evidence/qa-corrected-sheet-receipt.jpg"
       ]
+    },
+    {
+      "id": "PROP-DEL-01",
+      "scenario": "Submit a synthetic consultation lead in the isolated Property Agent draft",
+      "observed": "The bot displayed its submission confirmation and one matching lead appeared in QA Leads row 5. Name and email matched exactly. Phone matched digits and was stored as text.",
+      "status": "pass",
+      "verifiedRange": "'QA Leads'!A1:D12",
+      "matches": 1,
+      "receipt": {
+        "row": 5,
+        "values": [
+          "QA Property 20261215-01",
+          "qa-property-20261215-01@example.com",
+          "12025550150"
+        ]
+      },
+      "mappings": {
+        "Name": "user_name",
+        "Email": "user_email",
+        "Phone": "user_phone"
+      },
+      "screenshotPaths": [
+        "../../property-agent/evidence/qa-consultation-submission.jpg",
+        "../../property-agent/evidence/qa-consultation-sheet-receipt.jpg"
+      ]
     }
   ]
 }

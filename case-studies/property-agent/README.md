@@ -9,3 +9,15 @@
 ![Property Agent current-offer response with placeholder copy](evidence/current-offer.jpg)
 
 ![Property Agent consultation reaches the final phone field](evidence/consultation-intake.jpg)
+
+## Controlled consultation delivery test
+
+1. In the Property Agent QA draft, connected the final phone field directly to the **QA Leads** add-row action. Verified the old booking route was disconnected from that field and the spreadsheet outputs reached only terminal messages. Sales email, booking, and the webhook were outside the tested path.
+2. Mapped the actual chatbot answers `user_name`, `user_email`, and `user_phone` into Name, Email, and Phone. Opened Live Preview and submitted `QA Property 20261215-01` through **Book A Free Consultation**.
+3. The chatbot displayed its confirmation. The QA spreadsheet had exactly one matching record in `A1:D12`, at row 5. The name and email matched exactly. The phone matched the submitted digits and was stored as text.
+
+![Property Agent confirms the synthetic consultation request](evidence/qa-consultation-submission.jpg)
+
+![QA spreadsheet showing the matching Property Agent test contact at row 5](evidence/qa-consultation-sheet-receipt.jpg)
+
+The QA run verifies consultation intake and spreadsheet receipt. The confirmation text mentions advisor contact. No advisor receipt or booking was part of this run.

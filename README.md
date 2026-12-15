@@ -5,5 +5,5 @@
 1. [See the project inventory and recommended review order](project-inventory.md).
 2. [Read the Dubai Property Developers AI Assistant case study](case-studies/dubai-property-developers-ai-assistant/README.md) for the business purpose, configured workflow, and integration status.
 3. [Open the running chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html) and [review the captured output](case-studies/dubai-property-developers-ai-assistant/evidence/required-field-validation.jpg). The published lead form was tested with empty fields.
-4. [Read the test evidence](case-studies/dubai-property-developers-ai-assistant/evidence/test-results.json) for the exact checks, observations, and blockers. The completed lead to spreadsheet and any sales handoff require a controlled run.
+4. [Read the test evidence](case-studies/dubai-property-developers-ai-assistant/evidence/test-results.json) for the exact checks, observations, and blockers. A synthetic lead was verified from chatbot intake to the QA spreadsheet. The investor menu loaded. AI answers and sales handoff are pending.
 

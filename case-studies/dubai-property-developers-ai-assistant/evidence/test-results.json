@@ -21,21 +21,38 @@
     },
     {
       "id": "QA-01",
-      "scenario": "Preview isolated copy",
-      "observed": "QA copy exists, Preview disabled, existing Google Sheets action retained",
-      "status": "blocked"
+      "scenario": "Start the repaired unpublished copy in Live Preview",
+      "observed": "Live Preview loaded the draft. The QA copy points to a dedicated Google Sheet and maps four lead fields.",
+      "status": "pass"
     },
     {
       "id": "E2E-01",
-      "scenario": "Complete synthetic investor enquiry and match receiving sheet row",
-      "status": "not_run",
-      "reason": "QA preview and dedicated sheet are pending"
+      "scenario": "Submit one synthetic contact and match the receiving QA sheet row",
+      "expected": "One row with the test contact name, email, and phone digits",
+      "observed": "One row in the verified QA range. Name and email matched exactly. Phone stored as a number without the leading plus. Country was blank because it was not requested before insert.",
+      "status": "pass",
+      "testContact": "QA Investor 20261215-01",
+      "sheetRangeChecked": "'QA Leads'!A1:D12",
+      "matchingRow": 2,
+      "observedCells": [
+        "QA Investor 20261215-01",
+        "qa-investor-20261215-01@example.com",
+        12025550146
+      ],
+      "screen": "qa-spreadsheet-receipt.jpg"
+    },
+    {
+      "id": "ROUTE-01",
+      "scenario": "Select the investor role after intake",
+      "observed": "Investor menu displayed Pool Investment, OFF-Plan, and Live Chat.",
+      "status": "pass",
+      "screen": "qa-investor-conversation.jpg"
     },
     {
       "id": "E2E-02",
-      "scenario": "Verify AI response and human handoff if triggered",
+      "scenario": "Verify off-plan and pooled investment branches, AI replies, refusal, and any sales handoff",
       "status": "not_run",
-      "reason": "No controlled completed conversation"
+      "reason": "The controlled run stopped after showing the investor menu."
     }
   ]
 }

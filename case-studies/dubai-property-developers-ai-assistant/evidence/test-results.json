@@ -95,6 +95,36 @@
       "scenario": "Verify delivery to a sales recipient",
       "status": "not_run",
       "reason": "The receiving copies retained existing integrations. Final submission requires a dedicated test destination and authorized test inbox."
+    },
+    {
+      "id": "INV-DEL-01",
+      "scenario": "Submit a synthetic investment contact to the isolated QA sheet using the default spreadsheet field mapping",
+      "expected": "One row matching run 01",
+      "observed": "A new row repeated the earlier parent-assistant contact because the spreadsheet action referenced default contact fields. Run 01 did not appear in the checked range.",
+      "status": "fail",
+      "mismatchedRow": 3
+    },
+    {
+      "id": "INV-DEL-02",
+      "scenario": "Rerun the unpublished Investment Agent draft with explicit custom contact field mappings",
+      "observed": "Exactly one matching row for run 02 in the checked range. Name and email matched. Phone matched digits and was stored as text.",
+      "status": "pass",
+      "observedCells": [
+        "QA Investment 20261215-02",
+        "qa-investment-20261215-02@example.com",
+        "12025550149"
+      ],
+      "verifiedRange": "'QA Leads'!A1:D12",
+      "matchingRow": 4,
+      "mappings": {
+        "Name": "user_name",
+        "Email": "user_email",
+        "Phone": "user_whatsapp"
+      },
+      "screenshots": [
+        "../../investment-agent/evidence/qa-corrected-submission.jpg",
+        "../../investment-agent/evidence/qa-corrected-sheet-receipt.jpg"
+      ]
     }
   ]
 }

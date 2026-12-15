@@ -53,4 +53,4 @@ The existing synthetic session was resumed in the unpublished QA preview on 15 D
 
 ## 6. Receiving-agent previews
 
-[Property Agent](../property-agent/README.md) reached the consultation phone prompt, and [Investment Agent](../investment-agent/README.md) reached the off-plan email prompt in separate QA copies. No parent-to-child session was run. The final submissions were withheld because the copied workflows retained existing sales integrations.
+[Property Agent](../property-agent/README.md) reached the consultation phone prompt, and [Investment Agent](../investment-agent/README.md) reached the off-plan email prompt in separate QA copies. The Investment Agent then completed a separate controlled submission to the QA spreadsheet after the email and booking path was disconnected. The original cross-bot session, Property Agent delivery, and sales inbox receipt remain pending.

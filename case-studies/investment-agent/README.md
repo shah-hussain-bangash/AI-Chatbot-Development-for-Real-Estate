@@ -12,3 +12,15 @@ The budget limit blocks any entry above USD 99,999. Confirm the intended limit b
 ![Investment Agent rejects a budget above USD 99,999](evidence/budget-validation.jpg)
 
 ![Investment Agent reaches the final email field](evidence/off-plan-intake.jpg)
+
+## Controlled delivery test
+
+1. In the Investment Agent test copy, redirected the add-row action to the dedicated **QA Leads** tab. Disconnected the spreadsheet success output from email. The booking branch is downstream of email and was unreachable through this path.
+2. Submitted a synthetic off-plan contact. The spreadsheet created a row, but it repeated the earlier parent-assistant contact. The spreadsheet action was reading default contact fields while the chatbot collected distinct contact variables.
+3. Remapped Name to `user_name`, Email to `user_email`, and Phone to `user_whatsapp`. Reran the flow with a new test ID and verified exactly one matching record in `QA Leads!A1:D12`. Row 4 contained the submitted name, email, and phone digits. The phone was stored as text. The earlier mismatched row was retained as test evidence.
+
+![Corrected QA form submission](evidence/qa-corrected-submission.jpg)
+
+![QA spreadsheet showing the earlier mismatched row and the corrected result](evidence/qa-corrected-sheet-receipt.jpg)
+
+This run verifies Investment Agent intake through spreadsheet receipt. Sales email and booking were outside the configured QA path.

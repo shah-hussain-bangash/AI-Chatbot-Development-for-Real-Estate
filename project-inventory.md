@@ -19,6 +19,6 @@ Dashboard snapshot observed on 15 December 2026. The dashboard calls these colum
 | 13 | Joint Venture Proposal | Web | 13 | 4 | Workspace listing verified |
 | 14 | Pool-Investment | Web | 9 | 2 | Workspace listing verified |
 | 15 | Pooled Investment Proposal | Web | 10 | 0 | Workspace listing verified |
-| 16 | [Investment Agent](case-studies/investment-agent/README.md) | Web | 5 | 2 | Off-plan assessment and contact intake verified in QA |
+| 16 | [Investment Agent](case-studies/investment-agent/README.md) | Web | 5 | 2 | Off-plan assessment and matching spreadsheet receipt verified in QA |
 
 For each project, collect the purpose and audience, diagram the observed flow, verify a running entry point, test the primary and validation paths, and attach evidence of receipt when the flow writes to an external system.

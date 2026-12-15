@@ -49,10 +49,42 @@
       "screen": "qa-investor-conversation.jpg"
     },
     {
+      "id": "ROUTE-02",
+      "scenario": "Trace Pool Investment and OFF-Plan",
+      "observed": {
+        "poolInvestment": "Property Agent",
+        "offPlan": "Investment Agent"
+      },
+      "verification": "builder connections",
+      "status": "configuration_verified"
+    },
+    {
+      "id": "HANDOFF-01",
+      "scenario": "Select Live Chat in the investor menu",
+      "expected": "Open or initiate a human handoff",
+      "observed": "Selection appeared in chat. No response or handoff was shown. There is no connected output in the QA builder.",
+      "status": "fail"
+    },
+    {
+      "id": "AI-01",
+      "scenario": "Open AI Assistant and select Dubai Marina",
+      "observed": "Assistant greeted the visitor, presented neighborhoods, and asked for approximate budget in AED or USD after Dubai Marina was selected.",
+      "status": "pass",
+      "screenshot": "qa-ai-qualification.jpg"
+    },
+    {
+      "id": "AI-02",
+      "scenario": "Ask the AI assistant to end the chat and make no contact",
+      "input": "Please end this chat. No contact.",
+      "observed": "No additional prompt and no closing acknowledgement. QA sheet still showed one lead row.",
+      "status": "stopped_without_acknowledgement",
+      "screenshot": "qa-ai-end-chat.jpg"
+    },
+    {
       "id": "E2E-02",
-      "scenario": "Verify off-plan and pooled investment branches, AI replies, refusal, and any sales handoff",
+      "scenario": "Verify the receiving agents and salesperson receipt",
       "status": "not_run",
-      "reason": "The controlled run stopped after showing the investor menu."
+      "reason": "The two jumps point to separate workspace agents. A controlled receiving-bot run and sales receipt have yet to be recorded."
     }
   ]
 }

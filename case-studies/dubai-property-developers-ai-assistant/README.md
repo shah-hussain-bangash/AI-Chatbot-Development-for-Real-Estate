@@ -35,6 +35,20 @@ The published page was opened on 15 December 2026. With all three fields empty, 
 
 ![QA spreadsheet showing the single matching synthetic lead at row 2](evidence/qa-spreadsheet-receipt.jpg)
 
-## 5. Remaining checks
+## 5. Investor branches and AI behavior
 
-The verified scope is intake, spreadsheet receipt, and arrival at the investor menu. The test stopped at that menu. The off-plan and pooled investment branches, AI answers, refusal path, and any sales handoff still need controlled tests. The QA draft remained unpublished.
+The existing synthetic session was resumed in the unpublished QA preview on 15 December 2026.
+
+| Path | Observation | Result |
+| --- | --- | --- |
+| Pool Investment | The builder connects the button to a Bot Jump labeled **Property Agent**. | Destination verified in the builder |
+| OFF-Plan | The builder connects the button to a Bot Jump labeled **Investment Agent**. | Destination verified in the builder |
+| Investor Live Chat | The button recorded the selection, then the conversation showed no response or handoff. The button's output has no connection in the builder. | Failed in QA |
+| AI Assistant | The assistant greeted the visitor and offered Dubai neighborhoods. Selecting Dubai Marina led to a budget question in AED or USD. | Passed in QA |
+| End-chat request | After “Please end this chat. No contact.” the AI route stopped prompting. The preview showed no closing acknowledgement. The QA sheet still had one lead row. | Stopped without acknowledgement |
+
+![AI Assistant asks for a budget after Dubai Marina is selected](evidence/qa-ai-qualification.jpg)
+
+![QA conversation ends after a request to stop](evidence/qa-ai-end-chat.jpg)
+
+The two Bot Jump destinations are separate workspace agents. They were checked in the builder. A receiving-bot run and a verified sales handoff are still pending.

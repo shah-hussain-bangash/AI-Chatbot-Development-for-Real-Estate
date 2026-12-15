@@ -4,7 +4,7 @@ Dashboard snapshot observed on 15 December 2026. The dashboard calls these colum
 
 | Order | Project | Channel | Chats | Finished | Evidence status |
 | --- | --- | --- | ---: | ---: | --- |
-| 1 | [Dubai Property Developers AI Assistant](case-studies/dubai-property-developers-ai-assistant/README.md) | Web | 148 | 21 | Published validation, QA lead delivery, and investor menu verified |
+| 1 | [Dubai Property Developers AI Assistant](case-studies/dubai-property-developers-ai-assistant/README.md) | Web | 148 | 21 | Published validation, QA lead delivery, and AI prompts verified. Investor Live Chat handoff failed in QA. |
 | 2 | Dubai Property Development | Web | 380 | 20 | Workspace listing verified |
 | 3 | Zenith Developer Website | Web | 100 | 34 | Workspace listing verified |
 | 4 | Dubai Property | WhatsApp | 77 | 51 | Workspace listing verified |

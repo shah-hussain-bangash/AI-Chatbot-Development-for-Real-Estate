@@ -1,6 +1,6 @@
 # AI Chatbot Development for Real Estate
 
-This portfolio documents a Dubai property enquiry chatbot built in Landbot and real n8n automations for AI replies and CRM lead handling. It includes a published web demo, recorded QA output, an importable EspoCRM workflow, and the results of controlled tests.
+This portfolio documents a Dubai property enquiry chatbot built in Landbot and real n8n automations for AI replies and CRM lead handling. It includes a published web demo, recorded QA output, importable EspoCRM and Odoo workflows, and the results of controlled tests.
 
 [Open the web chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html) · [Browse the Landbot projects](project-inventory.md) · [Review n8n automations and execution evidence](n8n/README.md)
 
@@ -31,7 +31,7 @@ The parent assistant offers English, Arabic, Chinese, and Russian in its builder
 | Project | Available evidence |
 | --- | --- |
 | EspoCRM Lead Management | Five local regression cases passed with synthetic leads and a simulated CRM. |
-| AI Real Estate Lead Management for Odoo | The related automation portfolio provides an importable workflow with recorded tests for intake, duplicate handling and approval-gated delivery using simulated services. |
+| [AI Real Estate Lead Management for Odoo](n8n/odoo-lead-management/README.md) | The importable workflow includes a matching four-case test report for duplicate handling and approval-gated delivery using simulated services. |
 
 Start with the [n8n review and import guide](n8n/README.md), then download the [inactive EspoCRM workflow export](n8n/espocrm-lead-management/workflow.json) and compare your results with the [five-case regression report](n8n/espocrm-lead-management/regression-results.json).
 

@@ -1,10 +1,43 @@
 # AI Chatbot Development for Real Estate
 
-## Review sequence
+This portfolio documents a Dubai property enquiry chatbot built in Landbot and real n8n automations for AI replies and CRM lead handling. It includes a published web demo, recorded QA output, an importable EspoCRM workflow, and the results of controlled tests.
 
-1. [See the project inventory and recommended review order](project-inventory.md).
-2. [Read the Dubai Property Developers AI Assistant case study](case-studies/dubai-property-developers-ai-assistant/README.md) for the business purpose, configured workflow, and integration status.
-3. [Open the running chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html) and [review the captured output](case-studies/dubai-property-developers-ai-assistant/evidence/required-field-validation.jpg). The published lead form was tested with empty fields.
-4. [Read the test evidence](case-studies/dubai-property-developers-ai-assistant/evidence/test-results.json) for the exact checks, observations, and blockers. A synthetic lead was verified from chatbot intake to the QA spreadsheet. The investor menu and AI qualification prompts were verified. The investor Live Chat handoff failed in QA.
-5. [Review the Property Agent test](case-studies/property-agent/README.md) and [Investment Agent test](case-studies/investment-agent/README.md). Both receiving agents completed controlled submissions to the QA spreadsheet in their separate copies. Sales inbox receipt is pending.
-6. [Review both parent-to-receiver QA handoffs](case-studies/dubai-property-developers-ai-assistant/README.md#7-parent-to-receiver-qa-handoff). The receiving screens and original parent intake rows were verified in separate preview sessions.
+[Open the web chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html) · [Browse the Landbot projects](project-inventory.md) · [Review n8n automations and execution evidence](n8n/README.md)
+
+## 1. Try the published chatbot
+
+1. Open the web chatbot and find the **Jennifer** contact form.
+2. Keep **Name**, **Email**, and **Phone** blank and select **Continue**.
+3. Check that the form stays open and displays required-field messages for all three inputs. Compare the result with the recorded output below. This exercise requires no lead submission.
+
+![Published chatbot showing required-field validation for all three inputs](case-studies/dubai-property-developers-ai-assistant/evidence/required-field-validation.jpg)
+
+## 2. Follow a property enquiry through QA
+
+The parent assistant offers English, Arabic, Chinese, and Russian in its builder. In the recorded QA preview, investor leads could choose **Pool Investment** or **OFF-Plan**. A separate AI conversation asked for the visitor’s budget after they selected Dubai Marina.
+
+| Project | Recorded result | Evidence |
+| --- | --- | --- |
+| Dubai Property Developers AI Assistant | A synthetic lead appeared once in a dedicated Google Sheet. Both investor branches reached their receiving bots in separate preview sessions. | [Case study and screenshots](case-studies/dubai-property-developers-ai-assistant/README.md) · [Test results](case-studies/dubai-property-developers-ai-assistant/evidence/test-results.json) |
+| Property Agent | The Pool Investment route reached the receiving bot. A separate consultation test wrote one matching synthetic lead to the QA sheet. | [Consultation walkthrough and receipt](case-studies/property-agent/README.md) |
+| Investment Agent | The OFF-Plan route reached the assessment. Correcting the contact-field mappings produced one matching synthetic lead in a separate QA run. | [Assessment, mapping correction and receipt](case-studies/investment-agent/README.md) |
+
+1. Follow the [QA lead walkthrough](case-studies/dubai-property-developers-ai-assistant/README.md#4-verify-the-lead-from-the-unpublished-qa-copy) to see the chatbot input and matching spreadsheet receipt.
+2. Check the [parent-to-receiver handoffs](case-studies/dubai-property-developers-ai-assistant/README.md#7-parent-to-receiver-qa-handoff) to see where each menu choice led.
+3. Open each receiving agent’s case study to see its separate spreadsheet delivery test.
+
+## 3. Review and reproduce the n8n work
+
+| Project | Available evidence |
+| --- | --- |
+| EspoCRM Lead Management | Five local regression cases passed with synthetic leads and a simulated CRM. |
+| AI Real Estate Lead Management for Odoo | The related automation portfolio provides an importable workflow with recorded tests for intake, duplicate handling and approval-gated delivery using simulated services. |
+
+Start with the [n8n review and import guide](n8n/README.md), then download the [inactive EspoCRM workflow export](n8n/espocrm-lead-management/workflow.json) and compare your results with the [five-case regression report](n8n/espocrm-lead-management/regression-results.json).
+
+## 4. Review the remaining verification
+
+- The investor **Live Chat** button stopped after recording the selection in QA. Its output was disconnected in the builder.
+- The Investment Agent rejected budgets above **USD 99,999** in QA.
+- A receiving-agent submission completed within the same parent-to-receiver session, receipt in the sales inbox, and booking confirmation remain unverified.
+- A direct Landbot-to-n8n handoff and cloud delivery to CRM or customer channels remain unverified.

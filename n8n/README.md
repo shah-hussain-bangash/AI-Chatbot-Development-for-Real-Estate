@@ -21,8 +21,8 @@ All five scenarios passed in local n8n with a simulated EspoCRM API. The origina
 
 The [source EspoCRM project](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/tree/main/workflows/20-espocrm-lead-management) maintains the export and configuration guide. The exact workflow and regression report are included here for review and import.
 
-## 2. Review the related Odoo project
+## 2. Import and test the Odoo workflow
 
-The [AI Real Estate Lead Management workflow](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/tree/main/workflows/01-ai-real-estate-lead-management) covers a webhook enquiry, Odoo duplicate checks, AI classification and drafting, and Slack approval before email or WhatsApp delivery. Its [intake evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/workflows/01-ai-real-estate-lead-management/intake-execution.json) and [approval evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/workflows/01-ai-real-estate-lead-management/approval-execution.json) show local tests with synthetic enquiries and simulated services.
+Follow the [Odoo project guide](odoo-lead-management/README.md) to import the inactive workflow and verify how approval controls delivery. The guide links the importable export to the four recorded approval scenarios and an earlier intake test.
 
 The [Landbot case studies](../project-inventory.md) record chatbot intake and spreadsheet receipts. A runtime connection between those bots and these n8n workflows remains unverified.

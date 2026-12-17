@@ -16,7 +16,8 @@
       "expectedMatchingLeadCount": 1,
       "observedMatchingLeadCount": null,
       "executionReference": null,
-      "crmRecordAlias": null
+      "crmRecordAlias": null,
+      "crmLookupReference": null
     },
     {
       "id": "LB-N8N-ODOO-REPLAY",
@@ -24,7 +25,9 @@
       "expectedMatchingLeadCount": 1,
       "observedMatchingLeadCount": null,
       "executionReference": null,
-      "sameRecordAsCreate": null
+      "sameRecordAsCreate": null,
+      "crmLookupReference": null,
+      "crmRecordAlias": null
     },
     {
       "id": "LB-N8N-MISSING-EMAIL",
@@ -32,7 +35,8 @@
       "expectedNewLeadCount": 0,
       "observedNewLeadCount": null,
       "observedStopBoundary": null,
-      "executionReference": null
+      "executionReference": null,
+      "crmLookupReference": null
     }
   ]
 }

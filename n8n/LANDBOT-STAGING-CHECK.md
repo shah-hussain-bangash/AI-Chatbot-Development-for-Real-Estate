@@ -30,3 +30,15 @@ Before running, check the mappings against the actual QA bot fields and the n8n 
 If the QA form blocks the missing-email case before n8n, record it as a form-validation result. Verify the n8n rejection separately with a synthetic request to the approved test receiver before claiming downstream validation. If an execution fails or an Odoo result is uncertain, record the failure and inspect by marker before retrying.
 
 Save only synthetic examples, redacted execution references and test record counts in GitHub. Keep credentials, private workflow URLs and customer details out of the report.
+
+## Check the completed report
+
+Run the offline report checker from the repository root with Node.js:
+
+```bash
+node n8n/check-staging-report.mjs n8n/landbot-staging-run-template.json
+```
+
+The unchanged template reports `not_run` and zero passing cases. Run the same command against a copy populated with actual observations after staging. Use `partial` if some cases passed and the rest remain unrun, or `fail` when a case failed.
+
+A passing report requires identified test targets, outbound delivery disabled, and redacted references for each n8n execution and independent CRM lookup. The create and replay cases must identify the same CRM record alias. The missing-email case can pass only after an n8n rejection with zero new CRM leads. The checker validates the recorded fields. A reviewer still needs to inspect the referenced evidence.

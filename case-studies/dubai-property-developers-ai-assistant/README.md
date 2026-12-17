@@ -84,6 +84,12 @@ On 17 December 2026, the published Jennifer chatbot was checked in Chrome at a 3
 
 ### QA builder follow-up
 
-The existing Name, Email and Phone captions were configured as help text. In the unpublished QA copy, each caption was moved into the field’s dedicated **Label** setting, with all three fields still required. The Name setting was visible when its field editor was reopened in the same session. After a full builder reload, all three **Label** settings were empty and the original help text had returned. The label change could not be verified in a persisted draft.
+The Name, Email, and Phone captions originally used the **Help text** setting. The first attempt to move them to **Label** reverted after reload. On the second attempt, using the form editor’s **Apply** action saved all three labels. After a full reload, each field retained its label and **Required** setting, and the duplicate help text was empty.
 
-The accessibility retest remains open. Verify that the saved draft exposes an accessible name for each field, then submit the empty form and check that a screen reader announces the corresponding error for each input.
+| QA preview check | Observed result |
+| --- | --- |
+| Visible labels | Name, Email, and Phone appeared above the corresponding inputs in widget preview. |
+| Accessible names | In both widget and full-page previews, all three textboxes were unnamed. The form exposed no HTML label elements. |
+| Empty form | In full-page preview, submitting the empty form displayed three required-field messages. None of the three inputs exposed `aria-invalid`, `aria-describedby`, or `aria-errormessage`. The form exposed no alert or status role. |
+
+The saved builder settings improved the placement of the visible labels. Accessible names and programmatic error associations remain unresolved in the rendered form. The test inspected the browser’s rendered form and did not verify screen-reader speech. No contact details were entered.

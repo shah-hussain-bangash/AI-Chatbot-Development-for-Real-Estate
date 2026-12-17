@@ -46,6 +46,10 @@ The [Landbot case studies](../project-inventory.md) record chatbot intake and sp
 
 This inspection did not submit an enquiry or run the staging workflow. The visible staging setup does not provide evidence of a Landbot-to-n8n CRM write.
 
+### Recorded n8n Cloud intake dry run
+
+On 16 December 2026 a manual execution in an unpublished n8n Cloud workflow accepted one valid synthetic enquiry and rejected two inputs, one with a missing email and one outside the synthetic email domain. The [saved execution and screenshots](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/e0164d183ae127d1b2f75913e974ece34a2a5e40/docs/evidence/2026-12-16/n8n-cloud-intake-dry-run.md) show both branches. The [exported canvas](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/e0164d183ae127d1b2f75913e974ece34a2a5e40/examples/website-enquiry/n8n-cloud-intake-dry-run.json) shows that the three Odoo nodes and the duplicate decision were disabled and unreachable from the manual trigger. This run verifies the intake guard in n8n Cloud. It did not start in Landbot or write to Odoo.
+
 ### Evidence needed for a connected result
 
 Use the [Landbot staging walkthrough](LANDBOT-STAGING-CHECK.md) and its [unrun result template](landbot-staging-run-template.json) to capture the create, replay and missing-email results.

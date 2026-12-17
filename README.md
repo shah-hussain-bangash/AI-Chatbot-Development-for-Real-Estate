@@ -35,6 +35,10 @@ The parent assistant offers English, Arabic, Chinese, and Russian in its builder
 
 Start with the [n8n review and import guide](n8n/README.md), then download the [inactive EspoCRM workflow export](n8n/espocrm-lead-management/workflow.json) and compare your results with the [five-case regression report](n8n/espocrm-lead-management/regression-results.json).
 
+### Connected n8n and Odoo rehearsal
+
+A separate website-enquiry rehearsal used disposable n8n, Odoo and Mailpit services. It independently verified the Odoo record, approved an exact draft, and recovered from a lost receipt and an interrupted sender without a second send. [Case study](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/examples/website-enquiry/CASE-STUDY.md) · [Recorded recovery results](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/examples/website-enquiry/operator-reconciliation-native.json)
+
 ## 4. Review the remaining verification
 
 - The investor **Live Chat** button stopped after recording the selection in QA. Its output was disconnected in the builder.

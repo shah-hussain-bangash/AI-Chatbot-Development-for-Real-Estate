@@ -25,4 +25,12 @@ The [source EspoCRM project](https://github.com/shah-hussain-bangash/n8n-ai-auto
 
 Follow the [Odoo project guide](odoo-lead-management/README.md) to import the inactive workflow and verify how approval controls delivery. The guide links the importable export to the four recorded approval scenarios and an earlier intake test.
 
+### Reproduce the separate website-to-Odoo rehearsal
+
+1. Follow the [disposable service setup](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/examples/website-enquiry/README.md#run-locally) to start the synthetic form, n8n gateway and Odoo database.
+2. Follow the [approval rehearsal](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/examples/website-enquiry/APPROVAL-REHEARSAL.md#reproduce) to preview and approve the exact draft for the independently verified CRM record.
+3. Follow the [terminal recovery walkthrough](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/examples/website-enquiry/APPROVAL-REHEARSAL.md#reconcile-from-the-terminal) and compare the result with the [archived report](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/examples/website-enquiry/operator-reconciliation-native.json). Both recovery scenarios left the Mailpit inbox count unchanged during reconciliation.
+
+The connected rehearsal begins with its own website form and uses synthetic leads and local SMTP. The [integration pull request](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/pull/29) carries the implementation and test evidence.
+
 The [Landbot case studies](../project-inventory.md) record chatbot intake and spreadsheet receipts. A runtime connection between those bots and these n8n workflows remains unverified.

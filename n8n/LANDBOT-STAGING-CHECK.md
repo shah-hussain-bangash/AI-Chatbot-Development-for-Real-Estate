@@ -1,0 +1,32 @@
+# Landbot to n8n to Odoo staging check
+
+**Status** Planned. The published chatbot passed blank-field validation, and the n8n staging canvas showed synthetic fixtures. The connected Landbot-to-Odoo cases below are still unrun.
+
+## Select the test targets
+
+Use a separate Landbot QA copy and n8n test workflow with a CRM-only route. Confirm the Odoo test database and its integration account before connecting Odoo. Keep outbound notifications and customer delivery out of this test. Enter credentials through the platform's credential settings.
+
+Record the public-safe labels for the QA bot, n8n test workflow and Odoo test database in the [run record](landbot-staging-run-template.json). Use the [broader staging plan](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/docs/STAGING-ACCEPTANCE.md) for deployment and delivery checks.
+
+## Prepare one synthetic enquiry
+
+| Field | Test value or rule |
+| --- | --- |
+| Enquiry marker | `LB-QA-<unique run suffix>`. Carry the same value from the QA request into the n8n record and Odoo test lead. |
+| Name | `Synthetic Property Enquiry` |
+| Email | `lb-qa-<unique run suffix>@example.invalid`. Use the same value for the replay. |
+| Phone | `+12025550146`, stored and compared as text if passed through. No calls or texts. |
+
+Before running, check the mappings against the actual QA bot fields and the n8n test receiver. Preserve the plus sign on the phone when it is mapped. Keep this check separate from the existing Google Sheets receipt and the separate website-to-Odoo rehearsal.
+
+## Run and record the checks
+
+| Check | Evidence to retain | Pass condition |
+| --- | --- | --- |
+| Create | QA request marker, matching n8n execution reference and an independent Odoo lookup. | One Odoo test lead contains the same marker and email. |
+| Replay | Same input and marker, matching n8n execution reference and a second independent lookup. | The Odoo lead ID stays the same and the matching lead count stays at one. |
+| Missing email | Result from the QA form or validated n8n input rejection, plus the Odoo count for a fresh negative-case marker if the request reaches n8n. | The input stops at the observed boundary and creates zero Odoo leads. |
+
+If the QA form blocks the missing-email case before n8n, record it as a form-validation result. Verify the n8n rejection separately with a synthetic request to the approved test receiver before claiming downstream validation. If an execution fails or an Odoo result is uncertain, record the failure and inspect by marker before retrying.
+
+Save only synthetic examples, redacted execution references and test record counts in GitHub. Keep credentials, private workflow URLs and customer details out of the report.

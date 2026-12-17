@@ -48,6 +48,8 @@ This inspection did not submit an enquiry or run the staging workflow. The visib
 
 ### Evidence needed for a connected result
 
+Use the [Landbot staging walkthrough](LANDBOT-STAGING-CHECK.md) and its [unrun result template](landbot-staging-run-template.json) to capture the create, replay and missing-email results.
+
 1. Choose a separate Landbot QA bot, a test n8n workflow and an approved Odoo test database. Route only synthetic data to these destinations.
 2. Use a unique synthetic enquiry ID and verify that the Landbot QA request reaches the expected n8n execution.
 3. Independently read the matching Odoo record in the test database. Repeat the same enquiry ID and verify that no second lead is created.

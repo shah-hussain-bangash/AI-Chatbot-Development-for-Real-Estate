@@ -42,3 +42,11 @@ node n8n/check-staging-report.mjs n8n/landbot-staging-run-template.json
 The unchanged template reports `not_run` and zero passing cases. Run the same command against a copy populated with actual observations after staging. Use `partial` if some cases passed and the rest remain unrun, or `fail` when a case failed.
 
 A passing report requires identified test targets, outbound delivery disabled, and redacted references for each n8n execution and independent CRM lookup. The create and replay cases must identify the same CRM record alias. The missing-email case can pass only after an n8n rejection with zero new CRM leads. The checker validates the recorded fields. A reviewer still needs to inspect the referenced evidence.
+
+The offline checker also runs in [GitHub Actions](../.github/workflows/landbot-staging-report.yml). To reproduce its synthetic regression cases from the repository root, run:
+
+```bash
+node --test n8n/check-staging-report.test.mjs
+```
+
+The test fixtures exercise the report checker without connecting to Landbot, n8n or Odoo.

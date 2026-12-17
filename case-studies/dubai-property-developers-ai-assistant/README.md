@@ -82,4 +82,8 @@ On 17 December 2026, the published Jennifer chatbot was checked in Chrome at a 3
 | Accessible labels | All three inputs had visible captions. None had an associated HTML label, `aria-label` or `aria-labelledby`. |
 | Validation associations | The visible error text was present. After validation, the inputs exposed no `aria-invalid`, `aria-describedby` or `aria-errormessage`. |
 
-In the QA copy, associate each input with its visible caption and its own validation error, then rerun this check and verify the announcements with a screen reader. The test checked the rendered page and keyboard behavior. Screen reader speech and delivery to an external system were outside its scope.
+### QA builder follow-up
+
+The existing Name, Email and Phone captions were configured as help text. In the unpublished QA copy, each caption was moved into the field’s dedicated **Label** setting, with all three fields still required. The Name setting was visible when its field editor was reopened in the same session. After a full builder reload, all three **Label** settings were empty and the original help text had returned. The label change could not be verified in a persisted draft.
+
+The accessibility retest remains open. Verify that the saved draft exposes an accessible name for each field, then submit the empty form and check that a screen reader announces the corresponding error for each input.

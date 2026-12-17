@@ -12,6 +12,8 @@ This portfolio documents a Dubai property enquiry chatbot built in Landbot and r
 
 ![Published chatbot showing required-field validation for all three inputs](case-studies/dubai-property-developers-ai-assistant/evidence/required-field-validation.jpg)
 
+The [mobile keyboard check](case-studies/dubai-property-developers-ai-assistant/README.md#8-mobile-and-keyboard-intake-check) confirmed the form fits a 390 px viewport and flagged missing accessible links between fields, labels and validation errors.
+
 ## 2. Follow a property enquiry through QA
 
 The parent assistant offers English, Arabic, Chinese, and Russian in its builder. In the recorded QA preview, investor leads could choose **Pool Investment** or **OFF-Plan**. A separate AI conversation asked for the visitor’s budget after they selected Dubai Marina.

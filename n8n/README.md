@@ -34,3 +34,23 @@ Follow the [Odoo project guide](odoo-lead-management/README.md) to import the in
 The connected rehearsal begins with its own website form and uses synthetic leads and local SMTP. The [integration pull request](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/pull/29) carries the implementation and test evidence.
 
 The [Landbot case studies](../project-inventory.md) record chatbot intake and spreadsheet receipts. A runtime connection between those bots and these n8n workflows remains unverified.
+
+## 3. Verify the Landbot handoff in staging
+
+### Observed on 17 December 2026
+
+| Surface | Observation | What it verifies |
+| --- | --- | --- |
+| Published Jennifer chatbot | Selecting **Continue** with Name, Email and Phone blank showed a required-field message under all three inputs. The form remained open. | Published form validation |
+| Website Enquiry CRM staging draft | The n8n editor showed synthetic fixtures. Its staging note identified the Odoo nodes as disconnected, deactivated and without assigned credentials. | Test fixture setup visible in the editor |
+
+This inspection did not submit an enquiry or run the staging workflow. The visible staging setup does not provide evidence of a Landbot-to-n8n CRM write.
+
+### Evidence needed for a connected result
+
+1. Choose a separate Landbot QA bot, a test n8n workflow and an approved Odoo test database. Route only synthetic data to these destinations.
+2. Use a unique synthetic enquiry ID and verify that the Landbot QA request reaches the expected n8n execution.
+3. Independently read the matching Odoo record in the test database. Repeat the same enquiry ID and verify that no second lead is created.
+4. Record the observed result for each step, including any failure. Archive only sanitized evidence without webhook URLs, credentials or customer details.
+
+[Existing staging acceptance plan](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/docs/STAGING-ACCEPTANCE.md)

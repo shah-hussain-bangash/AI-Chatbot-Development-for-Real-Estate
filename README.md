@@ -4,6 +4,17 @@ This portfolio documents a Dubai property enquiry chatbot built in Landbot and r
 
 [Open the web chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html) · [Browse the Landbot projects](project-inventory.md) · [Review n8n automations and execution evidence](n8n/README.md)
 
+## Review the evidence
+
+| What to verify | Where it ran | Evidence |
+| --- | --- | --- |
+| Required name, email, and phone fields | Published Landbot demo | [Validation screenshot](case-studies/dubai-property-developers-ai-assistant/evidence/required-field-validation.jpg) |
+| AI asks for a budget after Dubai Marina is selected | Landbot QA preview | [Conversation screenshot](case-studies/dubai-property-developers-ai-assistant/evidence/qa-ai-qualification.jpg) |
+| One matching synthetic enquiry reaches Google Sheets | Landbot QA preview and test spreadsheet | [Spreadsheet receipt](case-studies/dubai-property-developers-ai-assistant/evidence/qa-spreadsheet-receipt.jpg) · [Test results](case-studies/dubai-property-developers-ai-assistant/evidence/test-results.json) |
+| Duplicate handling and approval-gated replies | Local n8n with simulated services | [Odoo workflow and test report](n8n/odoo-lead-management/README.md) |
+
+The Landbot runs and n8n rehearsals are separate. The [staging walkthrough](n8n/LANDBOT-STAGING-CHECK.md) lists the checks for a direct Landbot → n8n → Odoo handoff.
+
 ## 1. Try the published chatbot
 
 1. Open the web chatbot and find the **Jennifer** contact form.

@@ -58,9 +58,21 @@ A separate unpublished QA agent connected a one-field **Forms** block to a **Web
 
 The two different input values verify that the marker came from the form. The test did not map name, email, or phone, connect an Odoo database, or send notifications.
 
+### Full contact payload and replay
+
+In the same unpublished QA agent, the form mapped the required marker, name, email, and phone into the webhook request. The n8n workflow still consisted of a single test Webhook trigger.
+
+| Preview check | Observed result |
+| --- | --- |
+| Complete enquiry | n8n received one item with marker `LB-QA-CONTACT-20261218-01`, the synthetic name and email, and the phone value with its leading `+` intact. |
+| Missing email | Landbot displayed the required-field error under Email, and the n8n test listener stayed waiting. |
+| Replay with the same complete values | A second test execution received one item with the same four input values. |
+
+The replay checks that Landbot sends a consistent payload. CRM deduplication still needs an approved Odoo test database and an independent CRM lookup after each submission. No outbound notification was connected.
+
 ## 5. Review the remaining verification
 
 - The investor **Live Chat** button stopped after recording the selection in QA. Its output was disconnected in the builder.
 - The Investment Agent rejected budgets above **USD 99,999** in QA.
 - A receiving-agent submission completed within the same parent-to-receiver session, receipt in the sales inbox, and booking confirmation remain unverified.
-- Mapping the full enquiry to an approved Odoo test database and verifying that a replay leaves exactly one CRM record remain pending.
+- Verify that the mapped enquiry creates exactly one record in an approved Odoo test database and that a replay keeps the same CRM record ID.

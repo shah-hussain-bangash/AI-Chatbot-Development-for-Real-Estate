@@ -96,6 +96,10 @@ In the same unpublished QA agent, the form mapped the required marker, name, ema
 | Missing email | Landbot displayed the required-field error under Email, and the n8n test listener stayed waiting. |
 | Replay with the same complete values | A second test execution received one item with the same four input values. |
 
+![Cropped n8n execution output showing the synthetic marker, name, email, phone with its leading plus sign, and Landbot source](assets/readme/n8n-qa-replay-payload.jpg)
+
+*Saved n8n test execution. The crop shows the synthetic request body.*
+
 The replay checks that Landbot sends a consistent payload. CRM deduplication still needs an approved Odoo test database and an independent CRM lookup after each submission. No outbound notification was connected.
 
 ## 5. Review the remaining verification

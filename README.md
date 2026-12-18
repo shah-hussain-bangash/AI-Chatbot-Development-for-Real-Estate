@@ -2,9 +2,31 @@
 
 ![AI-generated cover of the Dubai skyline at dusk framed by a chat bubble](assets/readme/dubai-chatbot-cover.webp)
 
-This portfolio documents a Dubai property enquiry chatbot built in Landbot and real n8n automations for AI replies and CRM lead handling. It includes a published web demo, recorded QA output, importable EspoCRM and Odoo workflows, and the results of controlled tests.
+A Landbot chatbot for Dubai property enquiries, with n8n workflow exports for AI replies and CRM lead handling.
 
 [Open the web chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html) · [Browse the Landbot projects](project-inventory.md) · [Review n8n automations and execution evidence](n8n/README.md)
+
+## Project at a glance
+
+The chatbot captures Dubai property enquiries, routes investors to the relevant agent, and prepares lead data for workflow automation.
+
+| Capability | Verified outcome |
+| --- | --- |
+| Published chatbot | Three required fields blocked an empty submission. [Demo and screenshot](#1-try-the-published-chatbot) |
+| Investor routing | Pool Investment reached the Property Agent. Off-plan reached the Investment Agent in a separate QA session. [Handoff evidence](case-studies/dubai-property-developers-ai-assistant/README.md#7-parent-to-receiver-qa-handoff) |
+| Lead field mapping | The first Investment Agent run wrote the wrong contact. Explicit field mappings corrected it, and a rerun produced one matching row in the QA sheet. [Before-and-after evidence](case-studies/investment-agent/README.md) |
+| Landbot to n8n Cloud | The synthetic enquiry carried all four fields, preserved the phone prefix, and produced the same payload on replay. [Payload and replay results](#full-contact-payload-and-replay) |
+| Odoo | A separate website-to-Odoo rehearsal verified CRM persistence. The Landbot-to-Odoo write and duplicate check are still pending. [Disposable-service evidence](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/evidence/README.md#17-december-review-verification) |
+
+### Verified intake behavior
+
+```mermaid
+flowchart TD
+    Form["Landbot QA form"] --> Required{"Required fields present?"}
+    Required -->|Yes| Webhook["Send mapped contact fields"]
+    Webhook --> n8n["n8n Cloud test webhook"]
+    Required -->|No| Error["Show required-field error"]
+```
 
 ## 1. Try the published chatbot
 

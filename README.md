@@ -1,5 +1,7 @@
 # AI Chatbot Development for Real Estate
 
+![AI-generated cover of the Dubai skyline at dusk framed by a chat bubble](assets/readme/dubai-chatbot-cover.webp)
+
 This portfolio documents a Dubai property enquiry chatbot built in Landbot and real n8n automations for AI replies and CRM lead handling. It includes a published web demo, recorded QA output, importable EspoCRM and Odoo workflows, and the results of controlled tests.
 
 [Open the web chatbot](https://landbot.pro/v3/H-3446704-1ISAPOU2TZOY18QJ/index.html) · [Browse the Landbot projects](project-inventory.md) · [Review n8n automations and execution evidence](n8n/README.md)
@@ -27,6 +29,10 @@ The parent assistant offers English, Arabic, Chinese, and Russian in its builder
 3. Open each receiving agent’s case study to see its separate spreadsheet delivery test.
 
 ## 3. Review and reproduce the n8n work
+
+![Concept illustration of a chat bubble, workflow connections, and a database](assets/readme/automation-illustration.webp)
+
+*AI-generated concept illustration.*
 
 | Project | Available evidence |
 | --- | --- |

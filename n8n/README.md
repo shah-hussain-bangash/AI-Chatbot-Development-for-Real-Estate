@@ -33,7 +33,7 @@ Follow the [Odoo project guide](odoo-lead-management/README.md) to import the in
 
 The connected rehearsal begins with its own website form and uses synthetic leads and local SMTP. The [integration pull request](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/pull/29) carries the implementation and test evidence.
 
-The [Landbot case studies](../project-inventory.md) record chatbot intake and spreadsheet receipts. A runtime connection between those bots and these n8n workflows remains unverified.
+The [Landbot case studies](../project-inventory.md) record chatbot intake and spreadsheet receipts. A separate unpublished QA agent sent the [full contact payload and replay](../README.md#full-contact-payload-and-replay) to an n8n Cloud test webhook. Connected Odoo persistence remains pending.
 
 ## 3. Verify the Landbot handoff in staging
 
@@ -44,7 +44,7 @@ The [Landbot case studies](../project-inventory.md) record chatbot intake and sp
 | Published Jennifer chatbot | Selecting **Continue** with Name, Email and Phone blank showed a required-field message under all three inputs. The form remained open. | Published form validation |
 | Website Enquiry CRM staging draft | The n8n editor showed synthetic fixtures. Its staging note identified the Odoo nodes as disconnected, deactivated and without assigned credentials. | Test fixture setup visible in the editor |
 
-This inspection did not submit an enquiry or run the staging workflow. The visible staging setup does not provide evidence of a Landbot-to-n8n CRM write.
+This inspection did not submit an enquiry or run the staging workflow. The Odoo nodes remained disconnected during that inspection.
 
 ### Recorded n8n Cloud intake dry run
 

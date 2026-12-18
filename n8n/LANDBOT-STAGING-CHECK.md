@@ -1,10 +1,10 @@
 # Landbot to n8n to Odoo staging check
 
-**Status** Planned. The published chatbot passed blank-field validation, and the n8n staging canvas showed synthetic fixtures. The connected Landbot-to-Odoo cases below are still unrun.
+**Status** The [Landbot QA form test](../README.md#full-contact-payload-and-replay) verified receipt of all four mapped fields in n8n Cloud, including the leading `+` in the phone value. Replay produced the same payload. Missing email stopped at Landbot. The three connected Odoo cases below are still unrun.
 
 ## Select the test targets
 
-Use a separate Landbot QA copy and n8n test workflow with a CRM-only route. Confirm the Odoo test database and its integration account before connecting Odoo. Keep outbound notifications and customer delivery out of this test. Enter credentials through the platform's credential settings.
+Start with the verified form mappings in the unpublished Landbot QA agent. Use a dedicated n8n staging workflow with a CRM-only route. The single-node receiver used to verify the payload has no CRM connection. Confirm the Odoo test database and its integration account before connecting Odoo. Keep outbound notifications and customer delivery out of this test. Enter credentials through the platform's credential settings.
 
 Record the public-safe labels for the QA bot, n8n test workflow and Odoo test database in the [run record](landbot-staging-run-template.json). Use the [broader staging plan](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/ef9c55b43b2c7c14387845748d7862654012b66f/docs/STAGING-ACCEPTANCE.md) for deployment and delivery checks.
 

@@ -35,9 +35,20 @@ The parent assistant offers English, Arabic, Chinese, and Russian in its builder
 
 Start with the [n8n review and import guide](n8n/README.md), then download the [inactive EspoCRM workflow export](n8n/espocrm-lead-management/workflow.json) and compare your results with the [five-case regression report](n8n/espocrm-lead-management/regression-results.json).
 
-## 4. Review the remaining verification
+## 4. Repeat the Landbot-to-n8n webhook test
+
+On 18 December 2026, the **Test the request** control in an unpublished Landbot QA copy sent a fixed synthetic JSON payload to an unpublished n8n Cloud Webhook node. Landbot displayed **HTTP 200** and `Workflow was started`. The n8n execution succeeded and displayed exactly **one received item** with the matching marker `LB-QA-20261218-01` and source `landbot-qa`.
+
+1. Create an unpublished n8n workflow with a single **Webhook** trigger. Select **POST** and use **Test URL**.
+2. In an unpublished Landbot QA copy, add a disconnected **Webhook** block. Set the method to **POST**, enter the n8n test URL, and enable **Customize Body**.
+3. Use a JSON body such as `{"marker":"LB-QA-REPLAY-01","source":"landbot-qa"}`. In n8n choose **Listen for test event**, then in Landbot choose **Test the request**.
+4. Confirm HTTP 200 in Landbot and compare the received marker with the request. The test listener closes after the event.
+
+This check used the block tester with a fixed payload. It did not exercise the chat form's field mappings, write to CRM, or send notifications.
+
+## 5. Review the remaining verification
 
 - The investor **Live Chat** button stopped after recording the selection in QA. Its output was disconnected in the builder.
 - The Investment Agent rejected budgets above **USD 99,999** in QA.
 - A receiving-agent submission completed within the same parent-to-receiver session, receipt in the sales inbox, and booking confirmation remain unverified.
-- A direct Landbot-to-n8n handoff and cloud delivery to CRM or customer channels remain unverified.
+- Submission from the Landbot chat form through n8n to an approved Odoo test database remains unverified, including whether replay keeps one CRM record.

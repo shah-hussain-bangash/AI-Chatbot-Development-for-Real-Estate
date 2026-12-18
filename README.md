@@ -46,9 +46,21 @@ On 18 December 2026, the **Test the request** control in an unpublished Landbot 
 
 This check used the block tester with a fixed payload. It did not exercise the chat form's field mappings, write to CRM, or send notifications.
 
+### Live Preview form submission
+
+A separate unpublished QA agent connected a one-field **Forms** block to a **Webhook** block. The form stored the required marker in `qa_marker`. The webhook mapped `"marker": "@qa_marker"` and sent it to the n8n **Test URL**.
+
+| Preview action | Observed result |
+| --- | --- |
+| Submit `LB-QA-FORM-20261218-01` | n8n received one item with the exact marker and `source: landbot-qa-form`. |
+| Submit the form empty | Landbot displayed a required-field error. n8n remained waiting for its test event. |
+| Submit `LB-QA-FORM-20261218-02` | A second n8n run received one item with the second exact marker and the same source. |
+
+The two different input values verify that the marker came from the form. The test did not map name, email, or phone, connect an Odoo database, or send notifications.
+
 ## 5. Review the remaining verification
 
 - The investor **Live Chat** button stopped after recording the selection in QA. Its output was disconnected in the builder.
 - The Investment Agent rejected budgets above **USD 99,999** in QA.
 - A receiving-agent submission completed within the same parent-to-receiver session, receipt in the sales inbox, and booking confirmation remain unverified.
-- Submission from the Landbot chat form through n8n to an approved Odoo test database remains unverified, including whether replay keeps one CRM record.
+- Mapping the full enquiry to an approved Odoo test database and verifying that a replay leaves exactly one CRM record remain pending.

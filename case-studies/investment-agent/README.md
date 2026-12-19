@@ -35,3 +35,14 @@ On 19 December 2026, the unpublished Investment Agent copy had a configured maxi
 | USD 350,000 | The bot accepted the value and displayed the investment timeline choices. |
 
 The test stopped at the timeline question. USD 1,000,000 was selected for QA. Confirm the business ceiling before publishing any change to the live agent.
+
+## Parent-to-agent budget retest
+
+On 19 December 2026, a synthetic parent QA enquiry reached the **Copy of Investment Agent** through **I am Investor → OFF-Plan → Start Assessment → Off-Plan Investment**. The parent builder showed that copy as the selected jump target.
+
+| Test entry point | Observed budget behavior |
+| --- | --- |
+| Investment Agent QA draft | The saved maximum was USD 1,000,000. Its standalone preview accepted USD 350,000 in the earlier retest. |
+| Parent Live Preview after the jump | The receiving prompt rejected USD 350,000 and displayed `Maximum value is 99999`. |
+
+The two paths used different validation limits. The test stopped at the budget prompt, before entering contact details in the receiving agent. The cause of the mismatch and the receiver's spreadsheet behavior in that same session remain unverified.

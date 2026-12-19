@@ -45,4 +45,8 @@ On 19 December 2026, a synthetic parent QA enquiry reached the **Copy of Investm
 | Investment Agent QA draft | The saved maximum was USD 1,000,000. Its standalone preview accepted USD 350,000 in the earlier retest. |
 | Parent Live Preview after the jump | The receiving prompt rejected USD 350,000 and displayed `Maximum value is 99999`. |
 
-The two paths used different validation limits. The test stopped at the budget prompt, before entering contact details in the receiving agent. The cause of the mismatch and the receiver's spreadsheet behavior in that same session remain unverified.
+The two paths used different validation limits. The test stopped at the budget prompt before the receiving agent collected contact details.
+
+A follow-up check found no entries in the QA copy's **Publish history**. Landbot documents that Live Preview uses the current draft, that web share links use the most recently published version, and that a Jump to block may require its destination to be published. Those details do not identify the receiving version loaded by this specific jump. [Preview and share-link behavior](https://help.landbot.io/article/btoq6qbvwd-how-to-test-your-bot) · [Jump to troubleshooting](https://help.landbot.io/article/sob0maxp7b-fix-problems-with-the-landbot-mcp-and-plugin)
+
+To verify the version boundary, use a dedicated QA receiver with email and booking disconnected. Record its published version, then rerun the same parent jump and compare the observed cap. The same-session spreadsheet result remains pending.

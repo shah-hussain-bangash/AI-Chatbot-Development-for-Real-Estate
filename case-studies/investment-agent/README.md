@@ -53,4 +53,4 @@ A follow-up check found no entries in the QA copy's **Publish history**. Landbot
 
 A separate unpublished QA receiver contains only a numerical prompt and a confirmation message labeled `Receiver version A`. It has no contact fields or external integrations. Its standalone preview rejected USD 1,000,001 and accepted USD 350,000.
 
-The parent jump has not been redirected to this receiver. Publication of the isolated receiver and a controlled parent-jump test are pending. The same-session spreadsheet result remains pending.
+A separate unpublished QA parent contains one test button and a **Jump to** block pointed at this receiver. After saving the selection, Landbot disabled the parent preview and flagged the jump with `Wrong connection: check the blinking block`. The receiver was still unpublished at the time of this check. The original parent route was unchanged. The isolated runtime jump and the same-session spreadsheet result remain pending.

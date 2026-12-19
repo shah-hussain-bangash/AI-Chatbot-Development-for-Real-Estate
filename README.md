@@ -63,6 +63,10 @@ The parent assistant offers English, Arabic, Chinese, and Russian in its builder
 
 Start with the [n8n review and import guide](n8n/README.md), then download the [inactive EspoCRM workflow export](n8n/espocrm-lead-management/workflow.json) and compare your results with the [five-case regression report](n8n/espocrm-lead-management/regression-results.json).
 
+### Separate website-to-Odoo rehearsal
+
+A synthetic website enquiry exercised disposable n8n, Odoo, and Mailpit services. The rehearsal verified CRM persistence, approval of the exact draft, and recovery without a second send. [Hosted verification](https://github.com/shah-hussain-bangash/n8n-ai-automation-portfolio/blob/main/docs/evidence/README.md#17-december-review-verification)
+
 ## 4. Repeat the Landbot-to-n8n webhook test
 
 On 18 December 2026, the **Test the request** control in an unpublished Landbot QA copy sent a fixed synthetic JSON payload to an unpublished n8n Cloud Webhook node. Landbot displayed **HTTP 200** and `Workflow was started`. The n8n execution succeeded and displayed exactly **one received item** with the matching marker `LB-QA-20261218-01` and source `landbot-qa`.
@@ -108,3 +112,5 @@ The replay checks that Landbot sends a consistent payload. CRM deduplication sti
 - The standalone Investment Agent QA preview accepted **USD 350,000**. The same value failed after the parent chatbot’s off-plan jump, which still enforced **USD 99,999**. [Same-session retest](case-studies/investment-agent/README.md#parent-to-agent-budget-retest)
 - A receiving-agent submission completed within the same parent-to-receiver session, receipt in the sales inbox, and booking confirmation remain unverified.
 - Verify that the mapped enquiry creates exactly one record in an approved Odoo test database and that a replay keeps the same CRM record ID.
+
+Use the [Odoo staging checklist](n8n/LANDBOT-STAGING-CHECK.md) to run the CRM checks and capture the results.

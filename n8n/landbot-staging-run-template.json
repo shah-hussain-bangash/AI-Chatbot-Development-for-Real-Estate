@@ -1,0 +1,42 @@
+{
+  "status": "not_run",
+  "scope": "Synthetic Landbot QA to disposable or approved Odoo CRM",
+  "timeZone": "Asia/Dubai",
+  "runAt": null,
+  "targets": {
+    "landbotQaLabel": null,
+    "n8nTestWorkflowLabel": null,
+    "odooTestDatabaseLabel": null,
+    "outboundDisabled": null
+  },
+  "cases": [
+    {
+      "id": "LB-N8N-ODOO-CREATE",
+      "status": "not_run",
+      "expectedMatchingLeadCount": 1,
+      "observedMatchingLeadCount": null,
+      "executionReference": null,
+      "crmRecordAlias": null,
+      "crmLookupReference": null
+    },
+    {
+      "id": "LB-N8N-ODOO-REPLAY",
+      "status": "not_run",
+      "expectedMatchingLeadCount": 1,
+      "observedMatchingLeadCount": null,
+      "executionReference": null,
+      "sameRecordAsCreate": null,
+      "crmLookupReference": null,
+      "crmRecordAlias": null
+    },
+    {
+      "id": "LB-N8N-MISSING-EMAIL",
+      "status": "not_run",
+      "expectedNewLeadCount": 0,
+      "observedNewLeadCount": null,
+      "observedStopBoundary": null,
+      "executionReference": null,
+      "crmLookupReference": null
+    }
+  ]
+}

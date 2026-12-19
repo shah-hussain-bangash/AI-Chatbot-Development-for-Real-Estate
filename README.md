@@ -105,6 +105,6 @@ The replay checks that Landbot sends a consistent payload. CRM deduplication sti
 ## 5. Review the remaining verification
 
 - The investor **Live Chat** button stopped after recording the selection in QA. Its output was disconnected in the builder.
-- The Investment Agent rejected budgets above **USD 99,999** in QA.
+- The Investment Agent accepted **USD 350,000** after a QA-only budget change. The production ceiling still needs confirmation. [Budget retest](case-studies/investment-agent/README.md#qa-budget-retest)
 - A receiving-agent submission completed within the same parent-to-receiver session, receipt in the sales inbox, and booking confirmation remain unverified.
 - Verify that the mapped enquiry creates exactly one record in an approved Odoo test database and that a replay keeps the same CRM record ID.

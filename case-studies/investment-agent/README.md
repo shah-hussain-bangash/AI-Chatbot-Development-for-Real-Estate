@@ -24,3 +24,14 @@ The budget limit blocks any entry above USD 99,999. Confirm the intended limit b
 ![QA spreadsheet showing the earlier mismatched row and the corrected result](evidence/qa-corrected-sheet-receipt.jpg)
 
 This run verifies Investment Agent intake through spreadsheet receipt. Sales email and booking were outside the configured QA path.
+
+## QA budget retest
+
+On 19 December 2026, the unpublished Investment Agent copy had a configured maximum of USD 99,999. The QA ceiling was raised to USD 1,000,000 to test the numerical validation.
+
+| Synthetic input | Observed result |
+| --- | --- |
+| USD 1,000,001 | The field displayed `Maximum value is 1000000` and stayed on the budget question. |
+| USD 350,000 | The bot accepted the value and displayed the investment timeline choices. |
+
+The test stopped at the timeline question. USD 1,000,000 was selected for QA. Confirm the business ceiling before publishing any change to the live agent.

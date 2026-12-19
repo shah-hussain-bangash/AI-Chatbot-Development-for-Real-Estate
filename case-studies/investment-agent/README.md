@@ -49,4 +49,8 @@ The two paths used different validation limits. The test stopped at the budget p
 
 A follow-up check found no entries in the QA copy's **Publish history**. Landbot documents that Live Preview uses the current draft, that web share links use the most recently published version, and that a Jump to block may require its destination to be published. Those details do not identify the receiving version loaded by this specific jump. [Preview and share-link behavior](https://help.landbot.io/article/btoq6qbvwd-how-to-test-your-bot) · [Jump to troubleshooting](https://help.landbot.io/article/sob0maxp7b-fix-problems-with-the-landbot-mcp-and-plugin)
 
-To verify the version boundary, use a dedicated QA receiver with email and booking disconnected. Record its published version, then rerun the same parent jump and compare the observed cap. The same-session spreadsheet result remains pending.
+### Isolated receiver prepared
+
+A separate unpublished QA receiver contains only a numerical prompt and a confirmation message labeled `Receiver version A`. It has no contact fields or external integrations. Its standalone preview rejected USD 1,000,001 and accepted USD 350,000.
+
+The parent jump has not been redirected to this receiver. Publication of the isolated receiver and a controlled parent-jump test are pending. The same-session spreadsheet result remains pending.
